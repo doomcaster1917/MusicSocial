@@ -71,7 +71,7 @@ func main() {
 	// который будет перенаправлять запросы в метод `healhcheckHandler`
 	// (мы создадим его чуть позже).
 	mux := http.NewServeMux()
-	mux.HandleFunc("/v1/healthcheck", app.healthcheckHandler)
+	mux.HandleFunc("/v1/healthcheck", app.getArticleHandler)
 
 	// Объявляем HTTP-сервер с настройками тайм-аута, который прослушивает порт,
 	// указанный в структуре конфигурации, и использует созданный выше мультиплексор.
