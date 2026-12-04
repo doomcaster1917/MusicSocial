@@ -10,7 +10,7 @@ import (
 	"github.com/go-chi/chi/v5"
 )
 
-func (app *application) getArticleHandler(w http.ResponseWriter, r *http.Request) {
+func (app *application) getUserleHandler(w http.ResponseWriter, r *http.Request) {
 	param := chi.URLParam(r, "id")
 
 	id, err := strconv.ParseInt(param, 10, 64)

@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS venue_followed_venues;
+DROP TABLE IF EXISTS venue_followed_bands;
+DROP TABLE IF EXISTS band_followed_venues;
+DROP TABLE IF EXISTS band_followed_bands;
+DROP TABLE IF EXISTS user_followed_venues;
+DROP TABLE IF EXISTS user_followed_bands;
+DROP TABLE IF EXISTS user_friends;
+DROP TABLE IF EXISTS private_dialogues;
+DROP TABLE IF EXISTS avatars;
+DROP TABLE IF EXISTS venues;
+DROP TABLE IF EXISTS bands;
+DROP TABLE IF EXISTS users;
+DROP TYPE IF EXISTS speaker_type;
